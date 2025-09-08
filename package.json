@@ -1,0 +1,19 @@
+{
+  "name": "gestion_libros",
+  "version": "1.0.0",
+  "description": "ejercicio getion de libros utilizando modulos",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CClaraM/Frontend_taller_modulos_ejercicio_7.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CClaraM/Frontend_taller_modulos_ejercicio_7/issues"
+  },
+  "homepage": "https://github.com/CClaraM/Frontend_taller_modulos_ejercicio_7#readme"
+}
